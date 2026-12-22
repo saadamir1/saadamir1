@@ -11,8 +11,8 @@ Islamabad · [LinkedIn](https://linkedin.com/in/saadamir) · [Medium](https://me
 - **[ChatFlow SaaS](https://github.com/saadamir1/chatflow-saas)** — Multi-tenant NestJS GraphQL backend with real-time chat, Stripe billing, and team workspaces.  
   PostgreSQL, JWT auth, and Socket.IO subscriptions.
 
-- **[Multimodal RAG](https://github.com/saadamir1/multimodal-rag-system)** — Retrieval over text, tables, and images, with an evaluation harness.  
-  Indexed 569 chunks from 3 PDFs, then scored answers with BLEU and ROUGE.
+- **[Multimodal RAG](https://github.com/saadamir1/multimodal-rag-system)** — PDF question answering over text, tables, and images, with citations and refusal.  
+  Sample eval: Recall@5 1.00 on 15 gold questions, including 2 out-of-corpus refusals.
 
 - **[MeriCloset](https://github.com/saadamir1/mericloset)** — Fashion discovery app with recommendations, a Gemini chatbot, and Stripe checkout. [Live](https://mericloset.vercel.app)  
   Collaborative filtering plus content scoring on a multi-brand catalog.
