@@ -1,0 +1,7 @@
+# Discussion
+
+## 22 Dec 2026
+
+- Profile RAG line still quoted the old 15-question sample eval.
+- Update to NIST corpus and honest span / answer scores after the RAG upgrade.
+- Profile line now quotes 15 of 18 span hits, 11 of 18 answers, 3 of 3 refusals.
