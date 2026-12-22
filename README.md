@@ -8,16 +8,31 @@ Islamabad · [LinkedIn](https://linkedin.com/in/saadamir) · [Medium](https://me
 
 ## Selected work
 
-- **[ChatFlow SaaS](https://github.com/saadamir1/chatflow-saas)** — Multi-tenant NestJS GraphQL backend with real-time chat, Stripe billing, and team workspaces.
-- **[Multimodal RAG](https://github.com/saadamir1/multimodal-rag-system)** — Retrieval over text, tables, and images, with an evaluation harness.
-- **[MeriCloset](https://github.com/saadamir1/mericloset)** — Fashion discovery app with recommendations, a Gemini chatbot, and Stripe checkout. [Live](https://mericloset.vercel.app)
-- **[RL Game Lab](https://github.com/saadamir1/rl-game-lab)** — Train and compare game-playing agents. Snake and Lunar Lander, with a [browser demo](https://saadamir1.github.io/rl-game-lab/).
-- **[Hybrid Consensus Chain](https://github.com/saadamir1/hybrid-consensus-chain)** — CLI blockchain in Go with hybrid PoW-BFT consensus and a UTXO ledger.
+- **[ChatFlow SaaS](https://github.com/saadamir1/chatflow-saas)** — Multi-tenant NestJS GraphQL backend with real-time chat, Stripe billing, and team workspaces.  
+  PostgreSQL, JWT auth, and Socket.IO subscriptions.
+
+- **[Multimodal RAG](https://github.com/saadamir1/multimodal-rag-system)** — Retrieval over text, tables, and images, with an evaluation harness.  
+  Indexed 569 chunks from 3 PDFs, then scored answers with BLEU and ROUGE.
+
+- **[MeriCloset](https://github.com/saadamir1/mericloset)** — Fashion discovery app with recommendations, a Gemini chatbot, and Stripe checkout. [Live](https://mericloset.vercel.app)  
+  Collaborative filtering plus content scoring on a multi-brand catalog.
+
+- **[RL Game Lab](https://github.com/saadamir1/rl-game-lab)** — Train and compare game-playing agents. Snake and Lunar Lander, with a [browser demo](https://saadamir1.github.io/rl-game-lab/).  
+  PPO Snake averages 30.0 apples vs greedy 17.66 across 3 seeds.
+
+- **[Hybrid Consensus Chain](https://github.com/saadamir1/hybrid-consensus-chain)** — CLI blockchain in Go with a UTXO ledger, wallets, and chain validation.  
+  Proof-of-work mining, plus trust-weighted checks before a block is accepted.
 
 ## Writing
 
-- **[I Spent Weeks Trying to Beat XGBoost With a Neural Network. It Won Anyway.](https://medium.com/@saadamir1/i-spent-weeks-trying-to-beat-xgboost-with-a-neural-network-it-won-anyway-752b724bbe18)** — GRU vs XGBoost on a production reorder problem.
+- **[I Spent Weeks Trying to Beat XGBoost With a Neural Network. It Won Anyway.](https://medium.com/@saadamir1/i-spent-weeks-trying-to-beat-xgboost-with-a-neural-network-it-won-anyway-752b724bbe18)** — GRU vs XGBoost on a production reorder problem. XGBoost stayed ahead.
 
 ## Stack
 
-`NestJS` `TypeScript` `PostgreSQL` `GraphQL` `Python` `XGBoost` `React`
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=flat)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
