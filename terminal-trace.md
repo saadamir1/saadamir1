@@ -4,3 +4,7 @@
 
 - Profile clone: `D:\MYAPPS\saadamir1-profile`.
 - RAG line updated to NIST sources and gold counts: span 15 of 18, contains 11 of 18, refusal 3 of 3.
+
+## 23 Dec 2026
+
+- RAG line updated to hybrid gold counts: span 18 of 18, contains 14 of 18, refusal 3 of 3.

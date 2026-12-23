@@ -12,7 +12,7 @@ Islamabad · [LinkedIn](https://linkedin.com/in/saadamir) · [Medium](https://me
   PostgreSQL, JWT auth, and Socket.IO subscriptions.
 
 - **[Multimodal RAG](https://github.com/saadamir1/multimodal-rag-system)** — Cited QA over NIST AI RMF, CSF 2.0, and the Generative AI Profile. Text, tables, figures, captions.  
-  BM25 eval: span hit 15 of 18, answer contains 11 of 18, refusal 3 of 3.
+  Hybrid eval: span hit 18 of 18, answer contains 14 of 18, refusal 3 of 3.
 
 - **[MeriCloset](https://github.com/saadamir1/mericloset)** — Fashion discovery app with recommendations, a Gemini chatbot, and Stripe checkout. [Live](https://mericloset.vercel.app)  
   Collaborative filtering plus content scoring on a multi-brand catalog.
