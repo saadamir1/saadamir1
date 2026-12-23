@@ -10,3 +10,4 @@
 
 - RAG hybrid eval measured with MiniLM, CLIP, and rerank loaded.
 - Profile line now quotes span hit 18 of 18, answer contains 14 of 18, refusal 3 of 3.
+- Added selected-work lines for semantic product search, colorify, and Sketch2Real with the measured scores.

@@ -23,6 +23,15 @@ Islamabad · [LinkedIn](https://linkedin.com/in/saadamir) · [Medium](https://me
 - **[Hybrid Consensus Chain](https://github.com/saadamir1/hybrid-consensus-chain)** — CLI blockchain in Go with a UTXO ledger, wallets, and chain validation.  
   Proof-of-work mining, plus trust-weighted checks before a block is accepted.
 
+- **[Semantic Product Search](https://github.com/saadamir1/semantic-product-search)** — ESCI ranking with BM25, MiniLM, RRF, and a fine-tuned MiniLM cross-encoder.  
+  Full US test, 8,956 queries: hybrid+CE nDCG 0.8397.
+
+- **[Colorify](https://github.com/saadamir1/colorify)** — Lab colorization with a trained U-Net and the Zhang 2016 DNN.  
+  Zhang public SSIM 0.9352 on 4 photos. Gray-copy remains the PSNR floor.
+
+- **[Sketch2Real CycleGAN](https://github.com/saadamir1/Sketch2Real-CycleGAN)** — Sketch-photo CycleGAN with paired eval and a short fine-tune.  
+  Holdout sketch→photo SSIM 0.337 shipped, 0.428 after fine-tune. Output is grayscale.
+
 ## Writing
 
 - **[I Spent Weeks Trying to Beat XGBoost With a Neural Network. It Won Anyway.](https://medium.com/@saadamir1/i-spent-weeks-trying-to-beat-xgboost-with-a-neural-network-it-won-anyway-752b724bbe18)** — GRU vs XGBoost on a production reorder problem. XGBoost stayed ahead.
