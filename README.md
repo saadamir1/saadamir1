@@ -26,8 +26,8 @@ Islamabad · [LinkedIn](https://linkedin.com/in/saadamir) · [Medium](https://me
 - **[Semantic Product Search](https://github.com/saadamir1/semantic-product-search)** — ESCI ranking with BM25, MiniLM, RRF, and a fine-tuned MiniLM cross-encoder.  
   Full US test, 8,956 queries: hybrid+CE nDCG 0.8397.
 
-- **[Colorify](https://github.com/saadamir1/colorify)** — Lab colorization with a trained U-Net and the Zhang 2016 DNN.  
-  Zhang public SSIM 0.9352 on 4 photos. Gray-copy remains the PSNR floor.
+- **[Colorify](https://github.com/saadamir1/colorify)** — Lab colorization with a trained ResNet U-Net and the Zhang 2016 DNN.  
+  Public SSIM 0.8395 on 4 photos. Zhang stays ahead at 0.9352.
 
 - **[Sketch2Real CycleGAN](https://github.com/saadamir1/Sketch2Real-CycleGAN)** — Sketch-photo CycleGAN with paired eval and a short fine-tune.  
   Holdout sketch→photo SSIM 0.337 shipped, 0.428 after fine-tune. Output is grayscale.

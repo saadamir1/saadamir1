@@ -8,3 +8,7 @@
 ## 23 Dec 2026
 
 - RAG line updated to hybrid gold counts: span 18 of 18, contains 14 of 18, refusal 3 of 3.
+
+## 24 Dec 2026
+
+- Colorify selected-work line updated to public SSIM 0.8395.

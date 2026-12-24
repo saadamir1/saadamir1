@@ -4,3 +4,4 @@
 2. 22 Dec 2026 — RAG line updated to NIST eval numbers.
 3. 23 Dec 2026 — RAG line updated to hybrid gold counts.
 4. 23 Dec 2026 — Added search, colorify, and Sketch2Real selected-work lines.
+5. 24 Dec 2026 — Colorify line updated to public SSIM 0.8395.
