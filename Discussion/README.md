@@ -15,3 +15,8 @@
 ## 24 Dec 2026
 
 - Colorify line updated to ResNet U-Net public SSIM 0.8395. Zhang 0.9352 stays the published baseline.
+
+## 25 Dec 2026
+
+- MeriCloset selected-work line now names MiniLM ask-search, similar pieces, and the trained For You ranker.
+- Did not quote the 24-item demo gold scores on the profile.

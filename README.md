@@ -14,8 +14,8 @@ Islamabad · [LinkedIn](https://linkedin.com/in/saadamir) · [Medium](https://me
 - **[Multimodal RAG](https://github.com/saadamir1/multimodal-rag-system)** — Cited QA over NIST AI RMF, CSF 2.0, and the Generative AI Profile. Text, tables, figures, captions.  
   Hybrid eval: span hit 18 of 18, answer contains 14 of 18, refusal 3 of 3.
 
-- **[MeriCloset](https://github.com/saadamir1/mericloset)** — Fashion discovery app with recommendations, a Gemini chatbot, and Stripe checkout. [Live](https://mericloset.vercel.app)  
-  Collaborative filtering plus content scoring on a multi-brand catalog.
+- **[MeriCloset](https://github.com/saadamir1/mericloset)** — Fashion shop with MiniLM ask-search, similar pieces, and a trained For You ranker. [Live](https://mericloset.vercel.app)  
+  MiniLM + BM25 fusion, plus a GradientBoosting ranker. Gemini chatbot and Stripe checkout.
 
 - **[RL Game Lab](https://github.com/saadamir1/rl-game-lab)** — Train and compare game-playing agents. Snake and Lunar Lander, with a [browser demo](https://saadamir1.github.io/rl-game-lab/).  
   PPO Snake averages 30.0 apples vs greedy 17.66 across 3 seeds.
