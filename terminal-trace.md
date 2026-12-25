@@ -16,3 +16,4 @@
 ## 25 Dec 2026
 
 - MeriCloset selected-work line updated to MiniLM + trained ranker. No demo gold scores on the profile.
+- Pinned descriptions updated: mericloset, colorify, nestjs-graphql-realtime-foundation. Also mericloset-backend.

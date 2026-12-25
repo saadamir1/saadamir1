@@ -20,3 +20,4 @@
 
 - MeriCloset selected-work line now names MiniLM ask-search, similar pieces, and the trained For You ranker.
 - Did not quote the 24-item demo gold scores on the profile.
+- Pinned cards still showed old MeriCloset FYP text, old Colorify notebook text, and an empty NestJS GraphQL description. Those GitHub descriptions are now current.
